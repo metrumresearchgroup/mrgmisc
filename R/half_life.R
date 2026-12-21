@@ -18,5 +18,5 @@ half_life <- function(cl,vc,vp,q){
   K12 <- q/vc
   K21 <- q/vp
   L2 = ((K10+K12+K21)-((K10+K12+K21)**2-4*K10*K21)**0.5)/2
-  return(0.693/L2)
+  return(log(2)/L2)
 }
